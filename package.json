@@ -1,0 +1,13 @@
+{
+  "name": "my-foundation-phase-hub",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Private Foundation Phase teaching and HOD organisation portal",
+  "type": "module",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {
+    "build": "node worker/build.mjs",
+    "test": "node worker/test.mjs",
+    "check": "node --check web/app.js && node --check web/plan-reference.js && node --check worker/api.js"
+  }
+}
